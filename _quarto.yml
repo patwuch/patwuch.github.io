@@ -1,0 +1,28 @@
+project:
+  type: website
+
+website:
+  title: "Patrick Wu's Homepage"
+  navbar:
+    background: primary
+    search: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: others.qmd
+        text: Others
+
+format:
+  html:
+    theme: [flatly]
+    css: style.css
+    mainfont: "Inter, sans-serif"
+    header-includes: |
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    toc: true
+    toc-depth: 3
+    toc-location: right
+    smooth-scroll: true
+    code-highlight: atom-one-light

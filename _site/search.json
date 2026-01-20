@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "others.html",
+    "href": "others.html",
+    "title": "Others",
+    "section": "",
+    "text": "In my spare time I am a ceramicist. You can see some of my works here"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Ongoing Projects",
+    "section": "",
+    "text": "I am currently working as a full-time Research Assistant at Taipei Medical University.\n\n\n\nMolecular Parasitology\nAffiliated with the Dept. of Molecular Parasitology & Tropical Disease\n\n\nProject A: Genomic Sequencing\nDetails about your work in parasitology. You can describe your methodology or specific pathogens here.\n\n\nProject B: Vector Control\nFurther details on your second project in this department.\n\n\n\n\n\n\nHuman Microbiome\nAffiliated with the Core Laboratory of Human Microbiome\n\n\nProject C: Construction and development of bioinformatics pipeline for 16S and shotgun metagenomics targeted at the human microbiota\n\n\nProject D: How fiber supplementation timing affects microbiota-mediated SCFA metabolism and its impact on tumor microenvironment in Total Neoadjuvant Therapy\nDescription of the computational tools or wet-lab protocols you are developing."
+  }
+]

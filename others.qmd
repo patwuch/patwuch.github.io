@@ -1,0 +1,10 @@
+---
+title: "Others"
+---
+
+In my spare time I am a ceramicist. You can see some of my works here
+
+<div class="instagram-grid">
+{{< share-post "https://www.instagram.com/p/DGXQkKjSwTZ/" >}}
+{{< share-post "https://www.instagram.com/p/DGVNwcbyMJA/" >}}
+</div>
